@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Project Nexus</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>🚀 NEXUS</h1>
+  <input type="text" id="searchInput" placeholder="Search crypto..." />
+  <select id="sortSelect">
+    <option value="market_cap_desc">Market Cap</option>
+    <option value="price_desc">Price</option>
+  </select>
+  <button id="themeToggle">Toggle Theme</button>
+</header>
+
+<section>
+  <canvas id="marketChart" width="400" height="150"></canvas>
+</section>
+
+<section id="cryptoList"></section>
+
+<div style="text-align:center;">
+  <button id="prevPage">Prev</button>
+  <span id="pageNumber">1</span>
+  <button id="nextPage">Next</button>
+</div>
+
+<script type="module" src="./js/App.js"></script>
+</body>
+</html>
